@@ -1,0 +1,23 @@
+1
+00:00:02,000 --> 00:00:07,500
+Marina: Bom dia, hoje a pauta é o orçamento do trimestre e o cronograma.
+
+2
+00:00:08,000 --> 00:00:13,000
+Rafael: O orçamento cresceu porque o fornecedor reajustou o contrato.
+
+3
+00:00:13,500 --> 00:00:19,000
+Marina: Então precisamos revisar o orçamento linha a linha até sexta.
+
+4
+00:00:31,000 --> 00:00:37,000
+Rafael: [capítulo: Cronograma] No cronograma, a entrega piloto fica para março.
+
+5
+00:00:37,500 --> 00:00:43,000
+Marina: E o treinamento da equipe entra antes da entrega piloto.
+
+6
+00:00:55,000 --> 00:01:01,000
+Rafael: Fechando: orçamento revisado, cronograma aprovado e responsáveis definidos.
