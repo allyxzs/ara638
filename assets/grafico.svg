@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Georgia, serif">
+<rect width="760" height="330" fill="#f3ecdc"/>
+<text x="40" y="44" font-size="24" fill="#2b2620">ARA 638 — Transcritor Automático</text>
+<text x="40" y="72" font-size="15" fill="#6a5f4c">demo local: 6 segmentos · 60 palavras · 3 capítulos · busca “orçamento”: 4 trechos</text>
+<text x="40" y="124" font-size="14" fill="#2b2620">1. Bom dia, hoje a pauta é o orçament (00:02)</text><rect x="330" y="108" width="400" height="20" rx="4" fill="#8a5a2b"/><text x="740" y="124" font-size="14" fill="#2b2620">32 palavras</text>
+<text x="40" y="164" font-size="14" fill="#2b2620">2. Cronograma (00:31)</text><rect x="330" y="148" width="250" height="20" rx="4" fill="#2e6b62"/><text x="590" y="164" font-size="14" fill="#2b2620">20 palavras</text>
+<text x="40" y="204" font-size="14" fill="#2b2620">3. Fechando: orçamento revisado, cron (00:55)</text><rect x="330" y="188" width="100" height="20" rx="4" fill="#a03d2d"/><text x="440" y="204" font-size="14" fill="#2b2620">8 palavras</text>
+<text x="40" y="300" font-size="13" fill="#6a5f4c">organiza legenda/transcrição existente — sem reconhecimento de voz</text>
+</svg>
